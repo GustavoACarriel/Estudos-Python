@@ -1,0 +1,10 @@
+info = input('Digite algo:\n')
+
+print(f'O tipo primitivo de "{info}" é: {type(info)}')
+print(f'Só tem espaços? {info.isspace()}')
+print(f'É numérico? {info.isnumeric()}')
+print(f'É alfabetico? {info.isalpha()}')
+print(f'É alfanumerico? {info.isalnum()}')
+print(f'É em minusculo? {info.islower()}')
+print(f'É em maiusculo? {info.isupper()}')
+print(f'Esta capitalizada? {info.istitle()}')
